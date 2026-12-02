@@ -1,3 +1,5 @@
+**This project is archived and no longer maintained.**
+
 # OE Manifests for Embedded USRP Devices
 
 This repository contains a manifest file used to build filesystems for
